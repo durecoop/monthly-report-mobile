@@ -22,7 +22,7 @@ html,body{
   font-family:'Pretendard',-apple-system,'Apple SD Gothic Neo','Noto Sans KR','맑은 고딕',sans-serif;
   background:#000;color:var(--text);
   -webkit-font-smoothing:antialiased;
-  font-size:16px;
+  font-size:19px;
   overscroll-behavior:none;
   touch-action:pan-y;
 }
@@ -61,7 +61,7 @@ html,body{
   flex:1;min-height:54px;
   background:rgba(255,255,255,.95);color:var(--text);
   border:none;border-radius:14px;
-  font-size:22px;font-weight:800;
+  font-size:26px;font-weight:800;
   display:flex;align-items:center;justify-content:center;gap:8px;
   box-shadow:0 4px 12px rgba(0,0,0,.25);
   cursor:pointer;transition:transform .15s,background .15s;
@@ -69,10 +69,10 @@ html,body{
 .nav-btn:active{transform:scale(.96);background:#f0eee5}
 .nav-btn.play{flex:0 0 80px;background:var(--gold);color:#fff}
 .nav-btn.play.on{background:var(--good)}
-.nav-btn .lbl{font-size:13px;font-weight:700;opacity:.85}
+.nav-btn .lbl{font-size:16px;font-weight:700;opacity:.85}
 .pageinfo{
   position:fixed;top:14px;right:14px;z-index:100;
-  font-size:13px;font-weight:800;color:var(--text);
+  font-size:16px;font-weight:800;color:var(--text);
   background:rgba(255,255,255,.92);padding:6px 12px;border-radius:999px;
   box-shadow:0 2px 8px rgba(0,0,0,.18);
 }
@@ -85,27 +85,27 @@ html,body{
 
 /* 타이포 (모바일 기준) */
 .eyebrow{
-  font-size:clamp(13px,3.4vw,16px);letter-spacing:1.5px;
+  font-size:clamp(16px,3.4vw,19px);letter-spacing:1.5px;
   color:var(--gold-d);text-transform:uppercase;font-weight:800;margin-bottom:14px;
 }
 .slide.dark .eyebrow,.slide.gold .eyebrow,.slide.warn .eyebrow{color:rgba(255,255,255,.95)}
 
 h1{
-  font-size:clamp(30px,7.8vw,52px);font-weight:900;
+  font-size:clamp(36px,7.8vw,62px);font-weight:900;
   line-height:1.18;letter-spacing:-1.2px;margin-bottom:16px;
 }
 h2{
-  font-size:clamp(24px,6.2vw,40px);font-weight:900;
+  font-size:clamp(29px,6.2vw,48px);font-weight:900;
   line-height:1.2;letter-spacing:-1px;margin-bottom:14px;
 }
 h3{
-  font-size:clamp(19px,4.6vw,28px);font-weight:800;
+  font-size:clamp(23px,4.6vw,34px);font-weight:800;
   color:var(--primary);margin-bottom:10px;
 }
 .slide.dark h3,.slide.gold h3,.slide.warn h3{color:var(--gold)}
 
 .lead{
-  font-size:clamp(15px,4vw,21px);line-height:1.55;
+  font-size:clamp(18px,4vw,25px);line-height:1.55;
   margin-bottom:18px;font-weight:500;
 }
 .slide.dark .lead,.slide.gold .lead,.slide.warn .lead{color:rgba(255,255,255,.97)}
@@ -125,12 +125,12 @@ h3{
   color:var(--text-l);box-shadow:none;
 }
 .stat .num{
-  font-size:clamp(26px,7vw,42px);font-weight:900;color:var(--primary);
+  font-size:clamp(31px,7vw,50px);font-weight:900;color:var(--primary);
   line-height:1;letter-spacing:-1px;
 }
 .slide.dark .stat .num,.slide.gold .stat .num,.slide.warn .stat .num{color:#fff}
 .stat .lbl{
-  font-size:clamp(12px,3.2vw,15px);margin-top:8px;
+  font-size:clamp(14px,3.2vw,18px);margin-top:8px;
   font-weight:600;line-height:1.4;
 }
 
@@ -138,14 +138,14 @@ h3{
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px -4px;}
 table{
   width:100%;min-width:520px;
-  border-collapse:collapse;font-size:clamp(12px,3.2vw,15px);
+  border-collapse:collapse;font-size:clamp(14px,3.2vw,18px);
   background:#fff;border-radius:10px;overflow:hidden;
   box-shadow:0 4px 14px rgba(0,0,0,.1);
 }
 th,td{padding:9px 10px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
 thead th{
   background:var(--primary);color:#fff;
-  font-size:clamp(11px,2.9vw,14px);font-weight:700;
+  font-size:clamp(13px,2.9vw,17px);font-weight:700;
 }
 tbody tr:nth-child(even){background:#fafaf6}
 tbody tr.hl{background:var(--highlight);font-weight:800}
@@ -158,12 +158,12 @@ td.neg{color:var(--warn);font-weight:800}
 .conclusion{
   background:linear-gradient(135deg,var(--gold) 0%,var(--gold-d) 100%);
   color:#fff;padding:14px 16px;margin:14px 0;border-radius:12px;
-  font-size:clamp(14px,3.7vw,18px);line-height:1.5;font-weight:700;
+  font-size:clamp(17px,3.7vw,22px);line-height:1.5;font-weight:700;
   box-shadow:0 6px 18px rgba(212,160,23,.3);
 }
 .conclusion::before{
   content:"✓ 한 줄로 정리";display:block;
-  font-size:clamp(11px,2.8vw,13px);font-weight:700;
+  font-size:clamp(13px,2.8vw,16px);font-weight:700;
   opacity:.92;margin-bottom:6px;letter-spacing:.5px;
 }
 .slide.gold .conclusion{background:rgba(255,255,255,.95);color:var(--gold-d)}
@@ -178,25 +178,25 @@ td.neg{color:var(--warn);font-weight:800}
   box-shadow:0 6px 18px rgba(0,0,0,.1);text-align:center;
 }
 .slide.dark .vs-card{background:rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(10px)}
-.vs-card .label{font-size:clamp(13px,3.4vw,16px);color:var(--muted);font-weight:700;margin-bottom:6px}
+.vs-card .label{font-size:clamp(16px,3.4vw,19px);color:var(--muted);font-weight:700;margin-bottom:6px}
 .slide.dark .vs-card .label{color:rgba(255,255,255,.9)}
 .vs-card .figure{
-  font-size:clamp(40px,11vw,64px);font-weight:900;color:var(--primary);
+  font-size:clamp(48px,11vw,77px);font-weight:900;color:var(--primary);
   letter-spacing:-2px;line-height:1;
 }
-.vs-card .small{font-size:clamp(12px,3.2vw,15px);margin-top:8px;line-height:1.45;font-weight:500}
+.vs-card .small{font-size:clamp(14px,3.2vw,18px);margin-top:8px;line-height:1.45;font-weight:500}
 .vs-card.bad .figure{color:var(--warn)}
 .vs-card.good .figure{color:var(--good)}
-.vs-arrow{font-size:clamp(28px,7vw,40px);color:var(--gold);font-weight:900;text-align:center}
+.vs-arrow{font-size:clamp(34px,7vw,48px);color:var(--gold);font-weight:900;text-align:center}
 
 /* 막대 차트 */
 .bar-chart{margin:12px 0}
 .bar-row{
   display:grid;grid-template-columns:90px 1fr 70px;
   gap:10px;align-items:center;margin:8px 0;
-  font-size:clamp(13px,3.4vw,16px);
+  font-size:clamp(16px,3.4vw,19px);
 }
-.bar-label{font-weight:700;font-size:clamp(12px,3.2vw,15px);line-height:1.2}
+.bar-label{font-weight:700;font-size:clamp(14px,3.2vw,18px);line-height:1.2}
 .bar-track{height:30px;background:rgba(0,0,0,.08);border-radius:6px;position:relative;overflow:hidden}
 .slide.dark .bar-track{background:rgba(255,255,255,.18)}
 .bar-fill{
@@ -205,13 +205,13 @@ td.neg{color:var(--warn);font-weight:800}
 }
 .bar-fill.warn{background:linear-gradient(90deg,#7a1f15 0%,var(--warn) 100%)}
 .bar-fill.good{background:linear-gradient(90deg,#1e7c43 0%,var(--good) 100%)}
-.bar-val{font-weight:800;text-align:right;font-variant-numeric:tabular-nums;font-size:clamp(13px,3.4vw,16px)}
+.bar-val{font-weight:800;text-align:right;font-variant-numeric:tabular-nums;font-size:clamp(16px,3.4vw,19px)}
 
 /* 불릿 */
 ul.bullets{list-style:none;margin:8px 0}
 ul.bullets li{
   padding:8px 0 8px 24px;position:relative;
-  font-size:clamp(15px,4vw,19px);line-height:1.45;font-weight:500;
+  font-size:clamp(18px,4vw,23px);line-height:1.45;font-weight:500;
 }
 ul.bullets li::before{
   content:"▸";color:var(--gold);position:absolute;left:0;
@@ -236,7 +236,7 @@ ul.bullets li::before{
 .person.muted{background:var(--neutral);opacity:.4}
 .people-legend{
   display:flex;gap:10px 16px;justify-content:center;margin-top:12px;flex-wrap:wrap;
-  font-size:clamp(11px,2.9vw,14px);font-weight:600;
+  font-size:clamp(13px,2.9vw,17px);font-weight:600;
 }
 .people-legend span{display:flex;align-items:center;gap:5px}
 .people-legend i{
@@ -250,14 +250,14 @@ ul.bullets li::before{
   gap:14px;margin:18px 0;flex-wrap:wrap;flex-direction:column;
 }
 .impact-big{
-  font-size:clamp(70px,18vw,110px);line-height:1;
+  font-size:clamp(84px,18vw,132px);line-height:1;
   color:var(--gold);filter:drop-shadow(0 6px 12px rgba(212,160,23,.4));
 }
-.impact-equals{font-size:clamp(28px,7vw,40px);font-weight:900;color:var(--text)}
+.impact-equals{font-size:clamp(34px,7vw,48px);font-weight:900;color:var(--text)}
 .slide.dark .impact-equals{color:#fff}
 .impact-multi{
   display:grid;grid-template-columns:repeat(7,1fr);gap:4px;max-width:280px;
-  font-size:clamp(28px,7vw,40px);line-height:1;color:var(--primary);
+  font-size:clamp(34px,7vw,48px);line-height:1;color:var(--primary);
 }
 .slide.dark .impact-multi{color:var(--gold)}
 
@@ -281,12 +281,12 @@ ul.bullets li::before{
   align-items:center;justify-content:center;
 }
 .donut .pct{
-  font-size:clamp(28px,7.5vw,44px);font-weight:900;color:var(--primary);
+  font-size:clamp(34px,7.5vw,53px);font-weight:900;color:var(--primary);
   letter-spacing:-1px;line-height:1;
 }
 .donut.warn .pct{color:var(--warn)}
 .donut.good .pct{color:var(--good)}
-.donut .label{font-size:clamp(11px,2.9vw,14px);margin-top:6px;font-weight:600}
+.donut .label{font-size:clamp(13px,2.9vw,17px);margin-top:6px;font-weight:600}
 
 /* SVG 라인 차트 (모바일에선 가로 스크롤 허용) */
 .line-chart-wrap{
@@ -297,7 +297,7 @@ ul.bullets li::before{
 .line-chart{width:100%;min-width:560px;height:clamp(220px,48vw,300px)}
 .line-chart .axis{stroke:#ccc;stroke-width:1}
 .line-chart .grid{stroke:#eee;stroke-width:1}
-.line-chart .axis-text{font-size:13px;fill:var(--muted);font-weight:600}
+.line-chart .axis-text{font-size:16px;fill:var(--muted);font-weight:600}
 .line-chart .line{
   fill:none;stroke:var(--primary);stroke-width:4;
   stroke-linecap:round;stroke-linejoin:round;
@@ -309,7 +309,7 @@ ul.bullets li::before{
 .slide.active .line-chart .area{opacity:1}
 .line-chart .pt{fill:var(--gold);stroke:#fff;stroke-width:3;opacity:0;transition:opacity .4s ease}
 .slide.active .line-chart .pt{opacity:1}
-.line-chart .pt-label{font-size:12px;fill:var(--text);font-weight:700;opacity:0;transition:opacity .4s ease 1.6s}
+.line-chart .pt-label{font-size:14px;fill:var(--text);font-weight:700;opacity:0;transition:opacity .4s ease 1.6s}
 .slide.active .line-chart .pt-label{opacity:1}
 
 /* 가로 막대 (단협별) */
@@ -317,14 +317,14 @@ ul.bullets li::before{
 .h-bar-row{
   display:grid;grid-template-columns:80px 1fr 56px;
   gap:8px;align-items:center;margin:6px 0;
-  font-size:clamp(12px,3.2vw,15px);
+  font-size:clamp(14px,3.2vw,18px);
 }
-.h-bar-label{font-weight:700;text-align:right;font-size:clamp(12px,3.2vw,15px)}
+.h-bar-label{font-weight:700;text-align:right;font-size:clamp(14px,3.2vw,18px)}
 .h-bar-track{height:22px;background:rgba(0,0,0,.08);border-radius:5px;overflow:hidden}
 .h-bar-fill{height:100%;background:var(--good);border-radius:5px;width:0;transition:width 1.3s cubic-bezier(.65,0,.35,1)}
 .h-bar-fill.low{background:var(--warn)}
 .h-bar-fill.mid{background:var(--gold)}
-.h-bar-val{font-weight:800;font-variant-numeric:tabular-nums;font-size:clamp(12px,3.2vw,15px)}
+.h-bar-val{font-weight:800;font-variant-numeric:tabular-nums;font-size:clamp(14px,3.2vw,18px)}
 
 /* 3단계 메시지 (세로 스택) */
 .three-step{display:grid;grid-template-columns:1fr;gap:10px;margin:14px 0}
@@ -336,16 +336,16 @@ ul.bullets li::before{
 .step:nth-child(2){border-top-color:var(--gold)}
 .step:nth-child(3){border-top-color:var(--warn)}
 .step .step-num{
-  font-size:clamp(11px,2.8vw,13px);font-weight:800;
+  font-size:clamp(13px,2.8vw,16px);font-weight:800;
   letter-spacing:1.5px;color:var(--muted);margin-bottom:5px;
 }
 .step .step-title{
-  font-size:clamp(16px,4.2vw,20px);font-weight:800;
+  font-size:clamp(19px,4.2vw,24px);font-weight:800;
   color:var(--primary);margin-bottom:8px;
 }
 .step:nth-child(2) .step-title{color:var(--gold-d)}
 .step:nth-child(3) .step-title{color:var(--warn)}
-.step .step-body{font-size:clamp(13px,3.5vw,16px);line-height:1.5;font-weight:500}
+.step .step-body{font-size:clamp(16px,3.5vw,19px);line-height:1.5;font-weight:500}
 .slide.dark .step{background:rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(10px)}
 .slide.dark .step .step-title{color:var(--gold)}
 .slide.dark .step .step-num{color:rgba(255,255,255,.7)}
@@ -368,11 +368,11 @@ ul.bullets li::before{
 .slide.dark .em-mark{background:rgba(212,160,23,.4);color:var(--gold)}
 
 .meta-row{display:flex;gap:18px 28px;padding-top:18px;flex-wrap:wrap;border-top:2px solid rgba(255,255,255,.3)}
-.meta-row div span{opacity:.85;display:block;font-size:clamp(11px,2.9vw,14px);margin-bottom:4px}
-.meta-row div strong{font-size:clamp(15px,4vw,19px);font-weight:800}
+.meta-row div span{opacity:.85;display:block;font-size:clamp(13px,2.9vw,17px);margin-bottom:4px}
+.meta-row div strong{font-size:clamp(18px,4vw,23px);font-weight:800}
 
 .chapter-num{
-  font-size:clamp(28px,7.5vw,42px);font-weight:900;
+  font-size:clamp(34px,7.5vw,50px);font-weight:900;
   color:var(--gold);opacity:.55;margin-bottom:14px;letter-spacing:2px;
 }
 .slide.gold .chapter-num{color:rgba(255,255,255,.5)}
@@ -382,7 +382,7 @@ ul.bullets li::before{
 .heatmap{
   display:grid;grid-template-columns:80px repeat(8,minmax(50px,1fr));
   gap:3px;min-width:520px;margin:0;
-  font-size:clamp(11px,2.8vw,13px);
+  font-size:clamp(13px,2.8vw,16px);
 }
 .heatmap > div{padding:8px 4px;text-align:center;font-weight:700;border-radius:5px}
 .heatmap .hd{background:var(--primary);color:#fff}
@@ -593,17 +593,17 @@ ul.bullets li::before{
     <h2 class="anim d1">시니어는 <span class="em-gold">자주 · 다양 · 묶어서</span> 삽니다</h2>
     <div class="stat-grid anim d2" style="margin-top:36px;">
       <div class="stat">
-        <div style="font-size:48px; margin-bottom:14px;">🔁</div>
+        <div style="font-size:58px; margin-bottom:14px;">🔁</div>
         <div class="num">1.5배</div>
         <div class="lbl"><strong>① 자주 산다</strong><br>월 주문횟수<br>30대 1.9회 → 70대 2.9회</div>
       </div>
       <div class="stat">
-        <div style="font-size:48px; margin-bottom:14px;">🛒</div>
+        <div style="font-size:58px; margin-bottom:14px;">🛒</div>
         <div class="num">1.5배</div>
         <div class="lbl"><strong>② 다양하게 산다</strong><br>월 구매 상품 종류<br>30대 12.7개 → 70대 18.9개</div>
       </div>
       <div class="stat">
-        <div style="font-size:48px; margin-bottom:14px;">📦</div>
+        <div style="font-size:58px; margin-bottom:14px;">📦</div>
         <div class="num">1.15배</div>
         <div class="lbl"><strong>③ 묶어서 산다</strong><br>1회 장바구니 상품 수<br>30대 7.0개 → 70대 8.0개</div>
       </div>
@@ -617,11 +617,11 @@ ul.bullets li::before{
     <h2 class="anim d1">젊을수록 <span class="em-warn">단발</span>, 나이 들수록 <span class="em-good">충성</span></h2>
     <div style="display:grid; grid-template-columns:1fr 1fr; gap:50px; max-width:1300px;" class="anim d2">
       <div>
-        <div style="font-size:clamp(22px,1.9vw,28px); font-weight:800; margin-bottom:14px; color:var(--warn);">30대 100명 중 53명이 한 번만 사고 끝</div>
+        <div style="font-size:clamp(26px,1.9vw,34px); font-weight:800; margin-bottom:14px; color:var(--warn);">30대 100명 중 53명이 한 번만 사고 끝</div>
         <div class="people-100" id="ppl30" style="grid-template-columns: repeat(10, 1fr); max-width:340px; margin:0;"></div>
       </div>
       <div>
-        <div style="font-size:clamp(22px,1.9vw,28px); font-weight:800; margin-bottom:14px; color:var(--good);">70대 100명 중 40명만 한 번만 사고 끝</div>
+        <div style="font-size:clamp(26px,1.9vw,34px); font-weight:800; margin-bottom:14px; color:var(--good);">70대 100명 중 40명만 한 번만 사고 끝</div>
         <div class="people-100" id="ppl70" style="grid-template-columns: repeat(10, 1fr); max-width:340px; margin:0;"></div>
       </div>
     </div>
@@ -650,7 +650,7 @@ ul.bullets li::before{
           <div class="label">30대 재구매율</div>
         </div>
       </div>
-      <div style="font-size:clamp(40px,4vw,64px); font-weight:900; color:var(--muted);">vs</div>
+      <div style="font-size:clamp(48px,4vw,77px); font-weight:900; color:var(--muted);">vs</div>
       <div class="donut good">
         <svg viewBox="0 0 200 200">
           <circle class="track" cx="100" cy="100" r="80"/>
@@ -715,7 +715,7 @@ ul.bullets li::before{
   <section class="slide dark">
     <div class="eyebrow anim">관점 전환</div>
     <h1 class="anim d1">진짜 과제는<br><span style="text-decoration:line-through; opacity:0.5;">어떻게 진입시킬까</span><br>가 아닙니다</h1>
-    <h1 class="anim d2" style="font-size:clamp(48px,6vw,80px); margin-top:30px;">
+    <h1 class="anim d2" style="font-size:clamp(58px,6vw,96px); margin-top:30px;">
       "<span class="em-gold">두 번째 주문</span>을<br>어떻게 만들까"입니다.
     </h1>
     <div class="conclusion anim d3" style="margin-top:30px;">
@@ -752,11 +752,11 @@ ul.bullets li::before{
     <div class="eyebrow anim">세대별 매출 본진</div>
     <h2 class="anim d1">베이비붐+386세대가 <span class="em-gold">매출 46%</span></h2>
     <div class="bar-chart anim d2">
-      <div class="bar-row"><div class="bar-label">전후세대<br><span style="font-size:14px;color:var(--muted);">~1955</span></div><div class="bar-track"><div class="bar-fill" data-w="13"></div></div><div class="bar-val">5.9%</div></div>
-      <div class="bar-row"><div class="bar-label">베이비붐+386<br><span style="font-size:14px;color:var(--muted);">1956~69</span></div><div class="bar-track"><div class="bar-fill good" data-w="100"></div></div><div class="bar-val">46.4%</div></div>
-      <div class="bar-row"><div class="bar-label">X세대<br><span style="font-size:14px;color:var(--muted);">1970~79</span></div><div class="bar-track"><div class="bar-fill" data-w="77"></div></div><div class="bar-val">35.9%</div></div>
-      <div class="bar-row"><div class="bar-label">밀레니얼<br><span style="font-size:14px;color:var(--muted);">1980~94</span></div><div class="bar-track"><div class="bar-fill" data-w="24"></div></div><div class="bar-val">11.1%</div></div>
-      <div class="bar-row"><div class="bar-label">Z세대<br><span style="font-size:14px;color:var(--muted);">1995~</span></div><div class="bar-track"><div class="bar-fill warn" data-w="2"></div></div><div class="bar-val">0.7%</div></div>
+      <div class="bar-row"><div class="bar-label">전후세대<br><span style="font-size:17px;color:var(--muted);">~1955</span></div><div class="bar-track"><div class="bar-fill" data-w="13"></div></div><div class="bar-val">5.9%</div></div>
+      <div class="bar-row"><div class="bar-label">베이비붐+386<br><span style="font-size:17px;color:var(--muted);">1956~69</span></div><div class="bar-track"><div class="bar-fill good" data-w="100"></div></div><div class="bar-val">46.4%</div></div>
+      <div class="bar-row"><div class="bar-label">X세대<br><span style="font-size:17px;color:var(--muted);">1970~79</span></div><div class="bar-track"><div class="bar-fill" data-w="77"></div></div><div class="bar-val">35.9%</div></div>
+      <div class="bar-row"><div class="bar-label">밀레니얼<br><span style="font-size:17px;color:var(--muted);">1980~94</span></div><div class="bar-track"><div class="bar-fill" data-w="24"></div></div><div class="bar-val">11.1%</div></div>
+      <div class="bar-row"><div class="bar-label">Z세대<br><span style="font-size:17px;color:var(--muted);">1995~</span></div><div class="bar-track"><div class="bar-fill warn" data-w="2"></div></div><div class="bar-val">0.7%</div></div>
     </div>
     <div class="conclusion anim d3">
       베이비붐+386 + X세대 합 <strong>82%</strong> — 50~70세가 사업의 거의 전부입니다.
@@ -862,7 +862,7 @@ ul.bullets li::before{
       <div class="cell l3">26%</div><div class="cell l2">6%</div><div class="cell l3">13%</div><div class="cell l2">8%</div>
       <div class="cell l1">2.6%</div><div class="cell l1">0.2%</div><div class="cell l2">4.7%</div><div class="cell l1">1.8%</div>
     </div>
-    <ul class="bullets anim d4" style="font-size:clamp(20px,1.7vw,24px);">
+    <ul class="bullets anim d4" style="font-size:clamp(24px,1.7vw,29px);">
       <li><span class="em-gold">40대</span> 건강기능 <strong>8.5%</strong> 최고 (흑염소·홍삼)</li>
       <li><span class="em-gold">30대</span> 가공·간편식 <strong>3.0%</strong> 최고 (두유·간편식)</li>
       <li><span class="em-gold">60·70대</span> 농산·과일·수산 <strong>최고 비중</strong> — 자연식 강세</li>
@@ -883,14 +883,14 @@ ul.bullets li::before{
     <div class="impact-row anim d2">
       <div style="text-align:center;">
         <div class="impact-big">👤</div>
-        <div style="font-size:clamp(20px,1.7vw,24px); font-weight:800; margin-top:10px;">큰손 1명<br><span style="opacity:0.8; font-size:0.8em;">월 125만원</span></div>
+        <div style="font-size:clamp(24px,1.7vw,29px); font-weight:800; margin-top:10px;">큰손 1명<br><span style="opacity:0.8; font-size:0.8em;">월 125만원</span></div>
       </div>
       <div class="impact-equals">=</div>
       <div style="text-align:center;">
         <div class="impact-multi">
           <span>👤</span><span>👤</span><span>👤</span><span>👤</span><span>👤</span><span>👤</span><span>👤</span>
         </div>
-        <div style="font-size:clamp(20px,1.7vw,24px); font-weight:800; margin-top:10px;">평균 조합원 6.6명<br><span style="opacity:0.8; font-size:0.8em;">월 19만원 × 6.6명</span></div>
+        <div style="font-size:clamp(24px,1.7vw,29px); font-weight:800; margin-top:10px;">평균 조합원 6.6명<br><span style="opacity:0.8; font-size:0.8em;">월 19만원 × 6.6명</span></div>
       </div>
     </div>
     <div class="stat-grid anim d3" style="margin-top:30px;">
@@ -1066,7 +1066,7 @@ ul.bullets li::before{
 
   <!-- 29. 감사 -->
   <section class="slide gold">
-    <h1 class="anim" style="text-align:center; font-size:clamp(72px,9vw,140px);">감사합니다</h1>
+    <h1 class="anim" style="text-align:center; font-size:clamp(86px,9vw,168px);">감사합니다</h1>
     <p class="lead anim d1" style="text-align:center; opacity:0.95; margin-top:36px;">
       온라인사업팀 · 2026. 5. 13.<br>
       문의 / 데이터 출처 : ERP 주문상세 · 조합원 마스터
